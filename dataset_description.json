@@ -1,0 +1,38 @@
+{
+  "Name": "ear-EEG dataset for AAD task in Multiple-speaker environment",
+  "BIDSVersion": "1.11.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "h2-r429-s0 Poly5 BrainVision converter",
+      "Version": "1.0.0",
+      "Description": "Conversion of deposited continuous ear-EEG; the source paper describes common-average rereferencing. No additional filtering, rereferencing or resampling is applied."
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Haolin, Zhu",
+    "Yujie, Yan",
+    "Xiran, Xu",
+    "Pei, Tian",
+    "Zhongshu, Ge",
+    "Xionghong, Wu",
+    "Jing, Chen"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.10803261",
+      "URL": "https://zenodo.org/records/10803261",
+      "Version": "1"
+    }
+  ],
+  "EthicsApprovals": [
+    "Before the experiments, subjects were briefed on the procedure and the objectives, given informed consent in accordance with a protocol approved by the Peking University Institutional Review Board."
+  ],
+  "Version": "1.0.0",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1109/ICASSP49660.2025.10890810",
+    "https://arxiv.org/abs/2409.08710",
+    "https://github.com/zhl486/Ear_EEG_code/tree/0c51a761af1eef987fbf5868b195fcbf688dd8f1"
+  ]
+}

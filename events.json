@@ -1,0 +1,11 @@
+{
+  "value": {
+    "Description": "Original integer value of the upstream Poly5 TRIGGERS channel at each transition, including its initial state; code meanings are not assigned."
+  },
+  "trial_type": {
+    "Description": "Marker source",
+    "Levels": {
+      "upstreamtrigger": "Transition in the source TRIGGERS channel; not a decoded condition or trial label."
+    }
+  }
+}

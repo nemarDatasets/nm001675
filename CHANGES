@@ -1,0 +1,2 @@
+1.0.0 2026-12-15
+  - Convert all 16 continuous ear-EEG recordings from https://doi.org/10.5281/zenodo.10803261 to BrainVision, selecting the authors' first 20 channels and preserving raw trigger transitions. Native metadata and other channels are omitted as described in README.

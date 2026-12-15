@@ -1,0 +1,20 @@
+{
+  "TaskName": "auditoryattention",
+  "TaskDescription": "Selective attention to one of four simultaneous speech streams; full continuous source recordings include intervals outside the experimental trials.",
+  "SamplingFrequency": 500,
+  "PowerLineFrequency": "n/a",
+  "EEGReference": "common average (as described by the source paper)",
+  "EEGGround": "wrist electrode",
+  "EEGChannelCount": 20,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "EEGPlacementScheme": "Other",
+  "Manufacturer": "TMSi",
+  "ManufacturersModelName": "SAGA 32+/64+",
+  "HardwareFilters": "n/a",
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 4396.236,
+  "RecordingType": "continuous"
+}
