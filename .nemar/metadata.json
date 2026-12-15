@@ -1,0 +1,76 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Haolin, Zhu": {},
+    "Yujie, Yan": {},
+    "Xiran, Xu": {},
+    "Pei, Tian": {},
+    "Zhongshu, Ge": {},
+    "Xionghong, Wu": {},
+    "Jing, Chen": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.10803261",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1109/ICASSP49660.2025.10890810",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001675",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001675",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "ear-EEG dataset for AAD task in Multiple-speaker environment",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "2.64 GB (17 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Continuous 20-channel ear-EEG recorded from 16 participants who attended to speech in a four-speaker environment, for auditory attention decoding (AAD). This BIDS derivative converts the original Poly5 recordings to BrainVision format without additional filtering, rereferencing or resampling. Raw trigger transitions are preserved as events.",
+  "methods_description": "Ear-EEG was recorded at 500 Hz with 52 channels per source file. The first 20 UNI channels were selected following the authors' cuteeg.m code. Recordings were converted to float32 BrainVision files in µV, and trigger channel transitions were represented as event rows.",
+  "keywords": [
+    {
+      "term": "ear-EEG"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "auditory attention decoding"
+    },
+    {
+      "term": "multiple-speaker environment"
+    },
+    {
+      "term": "selective attention"
+    }
+  ],
+  "source_hash": "11a5aac3bb337baf8be9bc43ea517eacba8991e4dbe3a1888248200ecf25a22f"
+}
